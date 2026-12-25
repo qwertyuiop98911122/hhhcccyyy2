@@ -1,0 +1,7 @@
+build/
+dist/
+*.pyc
+__pycache__/
+2f3c00cb42d6a66796fa66ebc8b22db7/
+release/*.exe
+release/*.zip
